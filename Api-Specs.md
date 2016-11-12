@@ -20,7 +20,7 @@ __Note:__ In little hurry, so can't really update the spec just now. Please keep
 
 ---
 
-## Home page
+## Home page (Renders html)
 
 __API__
 
@@ -34,11 +34,13 @@ __Response__
 
 - Renders home page
 
-  Here, the user will have access to start new game, like to `/game/start`
+  Here, the user will have access to start new game, like to `/game/start`.
+  Also, other information on how to join a game etc.
 
 __Validations__
 
 - If user already active into a game, then redirect to the _running_ game page
+- If the game is expired or over, flush those redis keys and then continue serving the index page
 
 __High level logic__
 
