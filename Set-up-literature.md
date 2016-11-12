@@ -36,3 +36,4 @@
 ## Outside the box (In host machine)
 
 1. Add in /etc/hosts at the end: `192.168.33.10  www.literature.dev`
+2. You're all ready, browse to `www.literature.dev` 👍 
