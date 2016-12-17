@@ -302,6 +302,19 @@ Show cards of type and range.
 }
 ```
 ---
+## http://www.literature.dev/game/delete
+
+Deletes the game in session.
+
+```
+{
+  "success": true,
+  "response": {
+    "success": true
+  }
+}
+```
+---
 ## http://www.literature.dev/chat
 
 Post new chat message in game.
@@ -318,8 +331,10 @@ Post new chat message in game.
 
 ```json
 {
-        "success": true,
-	"message": "Sample message"
+  "success": true,
+  "response": {
+    "message": "Sample message"
+  }
 }
 ```
 ---
