@@ -1,6 +1,6 @@
 ---
 
-- __[GET] http://www.literature.dev/game__
+__[GET] http://www.literature.dev/game__
 
 Gets game which is currently active in session.
 
@@ -62,7 +62,7 @@ Response:
 
 ---
 
-- __[POST] http://www.literature.dev/game/start__
+__[POST] http://www.literature.dev/game/start__
 
 Starts a new game in initialized state.
 
@@ -114,7 +114,7 @@ Response:
 
 ---
 
-- __[POST] http://www.literature.dev/game/{id}/join/{team}__
+__[POST] http://www.literature.dev/game/{id}/join/{team}__
 
 Join a game in given team.
 
@@ -176,7 +176,7 @@ Response:
 
 ---
 
-- __[POST] http://www.literature.dev/game/move/{card}/from/{user}__
+__[POST] http://www.literature.dev/game/move/{card}/from/{user}__
 
 Request a card from another user.
 
@@ -240,7 +240,7 @@ Response:
 
 ---
 
-- __[POST] http://www.literature.dev/game/show/{card}/{range}__
+__[POST] http://www.literature.dev/game/show/{card}/{range}__
 
 Show cards of type and range.
 
@@ -323,7 +323,7 @@ Response:
 
 ---
 
-- __[DELETE] http://www.literature.dev/game/delete__
+__[DELETE] http://www.literature.dev/game/delete__
 
 Deletes the game in session.
 
@@ -340,7 +340,7 @@ Response:
 
 ---
 
-- __[POST] http://www.literature.dev/chat__
+__[POST] http://www.literature.dev/chat__
 
 Post new chat message in game.
 
@@ -365,7 +365,7 @@ Response:
 
 ---
 
-- __Fail Response Format__
+__Fail Response Format__
 
 All fail responses will have the same following structure:
 
