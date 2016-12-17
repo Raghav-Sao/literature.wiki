@@ -223,6 +223,106 @@ Request a card from another user.
 }
 ```
 ---
+## http://www.literature.dev/game/show/{card}/{range}
+
+Show cards of type and range.
+
+```json
+{
+  "success": true,
+  "response": {
+    "success": true,
+    "game": {
+      "id": "g_9f2df7473ba4aeb782c3ce1fe1d6a609",
+      "createdAt": 1481646985,
+      "status": "active",
+      "prevTurn": "8rf2vdjbbrfv9luq5u549q0la6",
+      "prevTurnTime": 1481647290,
+      "nextTurn": "8rf2vdjbbrfv9luq5u549q0la6",
+      "usersCount": 4,
+      "users": [
+        "4p8a29tg90qm4a5atrebbetpt1",
+        "76dp78ll61tk1i9j0nqmbdshp6",
+        "9k2mr6i1n6kro861amoi5519q6",
+        "8rf2vdjbbrfv9luq5u549q0la6"
+      ],
+      "team0": [
+        "4p8a29tg90qm4a5atrebbetpt1",
+        "8rf2vdjbbrfv9luq5u549q0la6"
+      ],
+      "team1": [
+        "76dp78ll61tk1i9j0nqmbdshp6",
+        "9k2mr6i1n6kro861amoi5519q6"
+      ],
+      "points": {
+        "9k2mr6i1n6kro861amoi5519q6": 0,
+        "8rf2vdjbbrfv9luq5u549q0la6": 3,
+        "4p8a29tg90qm4a5atrebbetpt1": 4,
+        "76dp78ll61tk1i9j0nqmbdshp6": 0
+      }
+    },
+    "user": {
+      "id": "8rf2vdjbbrfv9luq5u549q0la6",
+      "cards": [
+        "c9",
+        "c10",
+        "d1",
+        "d9",
+        "h1",
+        "h2",
+        "h6",
+        "h9",
+        "s5",
+        "s8",
+        "s13"
+      ]
+    },
+    "showResult": [
+      {
+        "id": "4p8a29tg90qm4a5atrebbetpt1",
+        "cardsShown": [
+          "c3",
+          "c5",
+          "c2",
+          "c1"
+        ],
+        "points": 4
+      },
+      {
+        "id": "8rf2vdjbbrfv9luq5u549q0la6",
+        "cardsShown": [
+          "c4",
+          "c6",
+          "c1"
+        ],
+        "points": 3
+      }
+    ]
+  }
+}
+```
+---
+## http://www.literature.dev/chat
+
+Post new chat message in game.
+
+### Request
+
+```json
+{
+	"message": "Sample message"
+}
+```
+
+### Response
+
+```json
+{
+        "success": true,
+	"message": "Sample message"
+}
+```
+---
 ## Fail Response Format
 
 All fail responses will have the same following structure:
