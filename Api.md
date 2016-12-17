@@ -1,7 +1,10 @@
 ---
-## http://www.literature.dev/game
+
+- __[GET] http://www.literature.dev/game__
 
 Gets game which is currently active in session.
+
+Response:
 
 ```json
 {
@@ -56,10 +59,14 @@ Gets game which is currently active in session.
   }
 }
 ```
+
 ---
-## http://www.literature.dev/game/start
+
+- __[POST] http://www.literature.dev/game/start__
 
 Starts a new game in initialized state.
+
+Response:
 
 ```json
 {
@@ -104,10 +111,14 @@ Starts a new game in initialized state.
   }
 }
 ```
+
 ---
-## http://www.literature.dev/game/{game}/join/{team}
+
+- __[POST] http://www.literature.dev/game/{id}/join/{team}__
 
 Join a game in given team.
+
+Response:
 
 ```json
 {
@@ -162,10 +173,14 @@ Join a game in given team.
   }
 }
 ```
+
 ---
-## http://www.literature.dev/game/move/{card}/from/{user}
+
+- __[POST] http://www.literature.dev/game/move/{card}/from/{user}__
 
 Request a card from another user.
+
+Response:
 
 ```json
 {
@@ -222,10 +237,14 @@ Request a card from another user.
   }
 }
 ```
+
 ---
-## http://www.literature.dev/game/show/{card}/{range}
+
+- __[POST] http://www.literature.dev/game/show/{card}/{range}__
 
 Show cards of type and range.
+
+Response:
 
 ```json
 {
@@ -301,10 +320,14 @@ Show cards of type and range.
   }
 }
 ```
+
 ---
-## http://www.literature.dev/game/delete
+
+- __[DELETE] http://www.literature.dev/game/delete__
 
 Deletes the game in session.
+
+Response:
 
 ```
 {
@@ -314,12 +337,14 @@ Deletes the game in session.
   }
 }
 ```
+
 ---
-## http://www.literature.dev/chat
+
+- __[POST] http://www.literature.dev/chat__
 
 Post new chat message in game.
 
-### Request
+Request:
 
 ```json
 {
@@ -327,7 +352,7 @@ Post new chat message in game.
 }
 ```
 
-### Response
+Response:
 
 ```json
 {
@@ -337,8 +362,10 @@ Post new chat message in game.
   }
 }
 ```
+
 ---
-## Fail Response Format
+
+- __Fail Response Format__
 
 All fail responses will have the same following structure:
 
