@@ -105,7 +105,7 @@ Starts a new game in initialized state.
 }
 ```
 ---
-## http://www.literature.dev/game/g_9f2df7473ba4aeb782c3ce1fe1d6a609/join/team0
+## http://www.literature.dev/game/{game}/join/{team}
 
 Join a game in given team.
 
